@@ -2,6 +2,10 @@
 
 K-Nearest Neighbors (from scratch) heart disease prediction app.
 
+## Live app
+
+[Open Heart Disease KNN on Streamlit](https://knn-heart-disease-kwgebhcxtgtsnhgpyidqxi.streamlit.app/)
+
 ## Local setup
 
 ```bash
